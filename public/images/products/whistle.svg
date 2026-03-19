@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="2">
+  <circle cx="60" cy="60" r="50" opacity="0.1"/>
+  <ellipse cx="55" cy="60" rx="20" ry="12"/>
+  <rect x="72" y="55" width="25" height="10" rx="2"/>
+  <circle cx="95" cy="60" r="5" fill="currentColor" opacity="0.3"/>
+  <path d="M35 60 Q45 50 55 55" stroke-width="3"/>
+  <text x="60" y="95" text-anchor="middle" font-size="9" fill="currentColor" opacity="0.6">Whistle</text>
+</svg>

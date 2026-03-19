@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="2">
+  <circle cx="60" cy="60" r="50" opacity="0.1"/>
+  <rect x="50" y="65" width="20" height="35"/>
+  <path d="M45 65 L75 65 L72 55 L48 55 Z"/>
+  <line x1="60" y1="55" x2="60" y2="35"/>
+  <ellipse cx="60" cy="25" rx="8" ry="4"/>
+  <path d="M55 25 Q60 15 65 25" fill="currentColor" opacity="0.3"/>
+  <text x="60" y="112" text-anchor="middle" font-size="8" fill="currentColor" opacity="0.6">Bunsen Burner</text>
+</svg>

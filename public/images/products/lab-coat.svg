@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="2">
+  <circle cx="60" cy="60" r="50" opacity="0.1"/>
+  <path d="M40 35 L60 25 L80 35 L80 95 L40 95 Z"/>
+  <line x1="60" y1="25" x2="60" y2="50"/>
+  <line x1="50" y1="60" x2="70" y2="60"/>
+  <line x1="50" y1="75" x2="70" y2="75"/>
+  <text x="60" y="112" text-anchor="middle" font-size="9" fill="currentColor" opacity="0.6">Lab Coat</text>
+</svg>
